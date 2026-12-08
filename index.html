@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartStudy AI</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">🎓 SmartStudy AI</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#study">Study Material</a>
+        <a href="#features">Features</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tag">YOUR SMART LEARNING PARTNER</span>
+        <h1>Learn Smarter with <span>SmartStudy AI</span></h1>
+        <p>Transform your study material into easy notes,
+        flashcards and quizzes.</p>
+        <a href="#study" class="main-btn">Start Learning →</a>
+    </div>
+    <div class="hero-icon">📚</div>
+</section>
+
+<main class="container" id="study">
+
+    <h2>Study Material Generator</h2>
+    <p class="subtitle">Add your educational content below.</p>
+
+    <div class="input-card">
+        <label>YouTube Video Link</label>
+        <input type="url" id="youtubeLink"
+        placeholder="Paste YouTube video URL">
+
+        <label>Upload Study Document</label>
+        <input type="file" id="fileInput"
+        accept=".txt,.pdf,.docx,.ppt,.pptx">
+
+        <p class="small-note">
+            This beginner version reads TXT files. PDF, DOCX and PPTX
+            require document-processing libraries.
+        </p>
+
+        <label>Paste Your Study Content</label>
+        <textarea id="studyText"
+        placeholder="Paste your study notes or educational content here..."></textarea>
+
+        <button class="main-btn" id="generateBtn"
+        onclick="generateStudyMaterial()">
+            ✨ Generate Study Material
+        </button>
+
+        <p id="status" class="status"></p>
+    </div>
+
+    <section id="results" class="results hidden">
+
+        <h2>📖 Generated Study Resources</h2>
+
+        <div class="result-card">
+            <h3>📝 Easy Notes</h3>
+            <div id="notesOutput"></div>
+        </div>
+
+        <div class="result-card">
+            <h3>🗂️ Flashcards</h3>
+            <div id="flashcardsOutput"></div>
+        </div>
+
+        <div class="result-card">
+            <h3>🧠 MCQ Quiz</h3>
+            <div id="quizOutput"></div>
+        </div>
+
+        <div class="result-card">
+            <h3>💬 Study Assistant Chat</h3>
+            <div id="chatMessages" class="chat-messages">
+                <p class="bot-message">
+                    Hello! Ask me a question about your study material.
+                </p>
+            </div>
+
+            <div class="chat-input">
+                <input type="text" id="chatInput"
+                placeholder="Ask a question...">
+                <button onclick="askQuestion()">Send</button>
+            </div>
+        </div>
+
+    </section>
+
+</main>
+
+<section class="features" id="features">
+    <h2>Why SmartStudy AI?</h2>
+    <div class="feature-grid">
+        <div class="feature-card">
+            <span>📝</span>
+            <h3>Smart Notes</h3>
+            <p>Convert study material into organised notes.</p>
+        </div>
+        <div class="feature-card">
+            <span>🗂️</span>
+            <h3>Flashcards</h3>
+            <p>Revise important concepts easily.</p>
+        </div>
+        <div class="feature-card">
+            <span>🧠</span>
+            <h3>MCQ Quiz</h3>
+            <p>Test your understanding with quizzes.</p>
+        </div>
+        <div class="feature-card">
+            <span>💬</span>
+            <h3>AI Chat</h3>
+            <p>Ask questions about your study content.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 SmartStudy AI | Learn Smart, Learn Better 🚀</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
